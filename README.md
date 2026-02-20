@@ -30,7 +30,12 @@ either for getting the esp-32 out of deepsleep, or for showing a second page (de
 stack commands on the 3 buttons used and they wont work for getting the esp32-s3 out of sleep AND trigger a function)
 
 # extras
-- i’m also planning to design and release a series of cases as well as combined case + tablet/phone‑stand setups for this
+- i’m also designing and planning to release a series of cases as well as combined case + tablet/phone‑stand setups for this
+- first renders and photos here:
+<img width="628" height="472" alt="grafik" src="https://github.com/user-attachments/assets/da73f25d-6894-4d3e-8a2a-f429ecae5d30" />
+![WhatsApp Image 2026-02-20 at 23 53 09](https://github.com/user-attachments/assets/9d9ec9a8-c39d-4588-aa16-63de655d71bc)
+![WhatsApp Image 2026-02-20 at 23 53 09 (1)](https://github.com/user-attachments/assets/27b5d037-d0ac-434c-9059-fb525d3972a2)
+
 - i’m currently working on a physical control unit for adjusting volume and brightness, plus play/pause and next/previous track controls for tablets and phones—so you don’t have to fiddle with tiny on‑device buttons. This is especially useful for setups at a workbench or in the kitche—the design is inspired by the BeoLab 2000 control unit
 - i’m additionally designing a screw‑on expansion case for all my 7.5" enclosures, allowing you to mount an extra 1.47" LCD panel if you need real‑time metrics or other fast‑updating values
 
